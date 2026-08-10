@@ -1,0 +1,7 @@
+# Configuration for the DCO app (https://github.com/apps/dco).
+# Every commit in a pull request must carry a Signed-off-by trailer whose email
+# matches the commit author, including commits from repository members.
+allowRemediationCommits:
+  # Authors of an unsigned commit may push a follow-up commit that applies
+  # their sign-off retroactively instead of rewriting history.
+  individual: true
